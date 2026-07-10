@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>常见问题解答 | 产品支持</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
+        .faq-item { border-bottom: 1px solid #eee; padding: 10px 0; }
+        /* 隐藏默认的小三角 */
+        details > summary { list-style: none; }
+        summary::-webkit-details-marker { display: none; }
+        
+        summary { font-weight: bold; cursor: pointer; padding: 10px 0; font-size: 16px; display: flex; justify-content: space-between; }
+        summary::after { content: "+"; color: #888; font-size: 20px; }
+        details[open] summary::after { content: "-"; }
+        .faq-answer { padding: 10px 0 20px 0; color: #555; line-height: 1.6; }
+    </style>
+</head>
+<body>
+    <h2>常见问题解答 (FAQ)</h2>
+    
+    <details class="faq-item">
+        <summary>设备是否支持无线 CarPlay 和 Android Auto？</summary>
+        <div class="faq-answer">是的，我们的最新主板原生支持无线连接。请确保您的手机蓝牙和 Wi-Fi 均已开启，并在车机端打开对应应用。</div>
+    </details>
+
+    <details class="faq-item">
+        <summary>倒车影像画面是反的，如何镜像翻转？</summary>
+        <div class="faq-answer">请进入“工厂设置” -> “倒车影像设置”，勾选“水平镜像翻转”并保存，重启设备即可生效。</div>
+    </details>
+</body>
+</html>
+
+ <details class="faq-item">
+        <summary>我的GPS坏了，我该怎么修复？</summary>
+        <div class="faq-answer">1）检查主机后部的SMA连接是否松动
+2）检查是否有电缆损坏
+3）向下滑动屏幕并选择“重启”
+4）如果不行，执行恢复出厂设置
+设置 --> 用户 --> 备份/重置 --> 168 --> 清除所有数据
+5）如果上述步骤都无法解决问题，则更换GPS接收器</div>
+    </details>
+</body>
+</html>
